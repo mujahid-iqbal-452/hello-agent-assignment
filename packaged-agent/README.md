@@ -1,1 +1,1 @@
-![Project Screenshot](packaged-agent.bmp)
+![Packaged Agent](packaged-agent.png)

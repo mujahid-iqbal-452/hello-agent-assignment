@@ -1,0 +1,24 @@
+[project]
+name = "packaged-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "=Mujahid Iqbal", email = "=mujahidsir@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=1.106.1",
+    "openai-agents>=0.2.11",
+    "python-dotenv>=1.1.1",
+]
+
+[project.scripts]
+
+pk-agent = "packaged_agent.main:main"
+
+hello_agnt = "packaged_agent.main:hello_agent"
+
+[build-system]
+requires = ["uv_build>=0.8.11,<0.9.0"]
+build-backend = "uv_build"
